@@ -9,6 +9,9 @@
 
 The purpose of this project is to provide a template for new open source repositories.
 
+> [!IMPORTANT]
+> **DO NOT add a security policy file (e.g., `SECURITY.md`)**, it is inherited from the org.
+
 <!-- A more detailed Usage or detailed explaination of the repository here -->
 ## Usage
 
