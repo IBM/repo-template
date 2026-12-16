@@ -12,7 +12,7 @@ The purpose of this project is to provide a template for new open source reposit
 > [!IMPORTANT]
 > **DO NOT add a security policy file (e.g., `SECURITY.md`)**, it is inherited from the org.
 
-<!-- A more detailed Usage or detailed explaination of the repository here -->
+<!-- A more detailed Usage or detailed explanation of the repository here -->
 ## Usage
 
 This repository contains some example best practices for open source repositories:
